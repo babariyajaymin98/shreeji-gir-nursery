@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="gu" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>શ્રીજી ગીર નર્સરી | અસલ તાલાલા ગીર કેસર કેરીની કલમો - વિનુભાઈ પટેલ</title>
+    <meta name="description" content="તાલાલા ગીરની અસલ GI-ટેગ ધરાવતી કેસર કેરીની કલમો અને રોપા સીધા શ્રીજી ગીર નર્સરીમાંથી ખરીદો. સંપર્ક: વિનુભાઈ પટેલ +91 91066 73796.">
+    
+    <!-- Google Fonts: Anek Gujarati (Display/Headings) & Hind Vadodara (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Gujarati:wght@500;600;700;800&family=Hind+Vadodara:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Anek Gujarati', 'Hind Vadodara', 'sans-serif'],
+                        sans: ['Hind Vadodara', 'Anek Gujarati', 'sans-serif'],
+                    },
+                    colors: {
+                        spatial: {
+                            bg: '#07100c',
+                            surface: '#0d1c15',
+                            emerald: '#10b981',
+                            saffron: '#f59e0b',
+                            gold: '#fbbf24',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- GSAP + ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <style>
+        /* ==================== SPATIAL COMPUTING (visionOS) DESIGN SYSTEM ==================== */
+        :root {
+            --glass-bg: rgba(255, 255, 255, 0.065);
+            --glass-bg-elevated: rgba(255, 255, 255, 0.11);
+            --glass-border: rgba(255, 255, 255, 0.16);
+            --glass-highlight: rgba(255, 255, 255, 0.32);
+            --saffron-glow: rgba(245, 158, 11, 0.28);
+            --emerald-glow: rgba(16, 185, 129, 0.24);
+        }
+
+        body {
+            background-color: #07100c;
+            color: #f3f7f5;
+            overflow-x: hidden;
+            perspective: 1400px;
+        }
+
+        /* Ambient Volumetric Spatial Environment */
+        .spatial-universe {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background: 
+                radial-gradient(circle at 18% 15%, rgba(245, 158, 11, 0.16) 0%, transparent 42%),
+                radial-gradient(circle at 82% 25%, rgba(16, 185, 129, 0.18) 0%, transparent 45%),
+                radial-gradient(circle at 50% 85%, rgba(217, 119, 6, 0.14) 0%, transparent 50%),
+                linear-gradient(160deg, #060e0a 0%, #0b1913 50%, #07120d 100%);
+            pointer-events: none;
+        }
+
+        /* Subtle Spatial Perspective Grid */
+        .spatial-grid {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 64px 64px;
+            mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 35%, transparent 100%);
+            -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 35%, transparent 100%);
+            pointer-events: none;
+        }
+
+        /* Drifting Ambient Light Orbs */
+        .ambient-orb {
+            position: fixed;
+            border-radius: 9999px;
+            filter: blur(90px);
+            opacity: 0.55;
+            pointer-events: none;
+            z-index: -1;
+            animation: orbFloat 18s ease-in-out infinite alternate;
+        }
+        @keyframes orbFloat {
+            0% { transform: translate3d(0, 0, 0) scale(1); }
+            50% { transform: translate3d(40px, -30px, 0) scale(1.08); }
+            100% { transform: translate3d(-30px, 35px, 0) scale(0.95); }
+        }
+
+        /* Frosted Spatial Glass Window */
+        .spatial-window {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.035) 100%);
+            backdrop-filter: blur(28px) saturate(180%);
+            -webkit-backdrop-filter: blur(28px) saturate(180%);
+            border: 1px solid var(--glass-border);
+            box-shadow: 
+                0 24px 60px -12px rgba(0, 0, 0, 0.65),
+                inset 0 1px 0 0 var(--glass-highlight),
+                inset 0 0 24px rgba(255, 255, 255, 0.02);
+        }
+
+        /* Elevated Floating Glass Widget (Higher Z-depth) */
+        .spatial-widget {
+            background: linear-gradient(145deg, rgba(22, 42, 33, 0.78) 0%, rgba(12, 24, 19, 0.85) 100%);
+            backdrop-filter: blur(32px) saturate(200%);
+            -webkit-backdrop-filter: blur(32px) saturate(200%);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            box-shadow: 
+                0 20px 45px rgba(0, 0, 0, 0.6),
+                inset 0 1px 0 0 rgba(255, 255, 255, 0.35);
+        }
+
+        /* Spatial Pill Control */
+        .spatial-pill {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(20px) saturate(160%);
+            -webkit-backdrop-filter: blur(20px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.25);
+            transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .spatial-pill:hover {
+            background: rgba(255, 255, 255, 0.16);
+            border-color: rgba(255, 255, 255, 0.34);
+            transform: translateY(-2px);
+        }
+
+        /* Interactive 3D Tilt Card & Specular Glare */
+        .tilt-card {
+            transform-style: preserve-3d;
+            transition: transform 0.18s ease-out, box-shadow 0.3s ease;
+            position: relative;
+        }
+        .tilt-glare {
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            pointer-events: none;
+            background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.18), transparent 65%);
+            opacity: 0;
+            transition: opacity 0.25s ease;
+            z-index: 20;
+        }
+        .tilt-card:hover .tilt-glare {
+            opacity: 1;
+        }
+
+        /* Spatial Input Fields */
+        .spatial-input {
+            background: rgba(0, 0, 0, 0.28);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: #ffffff;
+            box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.35);
+            transition: all 0.25s ease;
+        }
+        .spatial-input:focus {
+            background: rgba(0, 0, 0, 0.42);
+            border-color: #fbbf24;
+            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.22), inset 0 2px 6px rgba(0, 0, 0, 0.35);
+            outline: none;
+        }
+        .spatial-input option {
+            background-color: #0d1c15;
+            color: #ffffff;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #07100c;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(245, 158, 11, 0.6);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-amber-400 selection:text-emerald-950 pb-28">
+
+    <!-- ==================== AMBIENT SPATIAL UNIVERSE ==================== -->
+    <div class="spatial-universe"></div>
+    <div class="spatial-grid"></div>
+    <div class="ambient-orb w-[34rem] h-[34rem] bg-amber-500/20 -top-24 -left-24"></div>
+    <div class="ambient-orb w-[32rem] h-[32rem] bg-emerald-500/20 top-1/3 -right-24" style="animation-delay: -6s;"></div>
+    <div class="ambient-orb w-[28rem] h-[28rem] bg-amber-600/15 bottom-10 left-1/4" style="animation-delay: -12s;"></div>
+
+    <!-- ==================== 1. FLOATING TOP SPATIAL HEADER ==================== -->
+    <header class="fixed top-4 left-0 right-0 z-50 px-4 sm:px-6 pointer-events-none">
+        <div class="max-w-6xl mx-auto pointer-events-auto">
+            <div class="spatial-window rounded-full px-3.5 sm:px-5 py-2.5 flex items-center justify-between gap-4">
+                <!-- Brand Identity (Clean Minimal Leaf Icon) -->
+                <a href="#hero" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-gradient-to-br from-amber-400 to-emerald-500 text-emerald-950 shadow-lg shadow-amber-500/20 shrink-0 group-hover:scale-105 transition-transform flex items-center justify-center">
+                        <i class="fa-solid fa-seedling text-lg sm:text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-lg sm:text-xl text-white tracking-tight block leading-none">
+                            શ્રીજી ગીર <span class="text-amber-400">નર્સરી</span>
+                        </span>
+                        <span class="text-[11px] font-medium text-emerald-200/80 block mt-0.5">
+                            તાલાલા ગીર • વિનુભાઈ પટેલ
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Center Spatial Status Pill (Desktop) -->
+                <div class="hidden lg:flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-emerald-100/90">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span>૧૦૦% અસલ GI-ટેગ માતૃવૃક્ષ કલમો ઉપલબ્ધ</span>
+                </div>
+
+                <!-- Right Spatial Actions -->
+                <div class="flex items-center gap-2 sm:gap-2.5">
+                    <a href="tel:+919106673796" class="spatial-pill inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-white">
+                        <i class="fa-solid fa-phone text-amber-400"></i>
+                        <span class="hidden sm:inline">+91 91066 73796</span>
+                    </a>
+                    <a href="https://wa.me/919106673796?text=%E0%AA%A8%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%87%20%E0%AA%B5%E0%AA%BF%E0%AA%A8%E0%AB%81%E0%AA%AD%E0%AA%BE%E0%AA%88%2C%20%E0%AA%AE%E0%AA%BE%E0%AA%B0%E0%AB%87%20%E0%AA%A4%E0%AA%BE%E0%AA%B2%E0%AA%BE%E0%AA%B2%E0%AA%BE%20%E0%AA%97%E0%AB%80%E0%AA%B0%20%E0%AA%95%E0%AB%87%E0%AA%B8%E0%AA%B0%20%E0%AA%95%E0%AB%87%E0%AA%B0%E0%AB%80%E0%AA%A8%E0%AA%BE%20%E0%AA%B0%E0%AB%8B%E0%AA%AA%E0%AA%BE%20%E0%AA%B5%E0%AA%BF%E0%AA%B6%E0%AB%87%20%E0%AA%AE%E0%AA%BE%E0%AA%B9%E0%AA%BF%E0%AA%A4%E0%AB%80%20%E0%AA%9C%E0%AB%8B%E0%AA%88%E0%AA%8F%20%E0%AA%9B%E0%AB%87." target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-emerald-950 bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 shadow-lg shadow-amber-500/25 transition-all hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>વોટ્સએપ</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. SPATIAL HERO WINDOW ==================== -->
+    <section id="hero" class="pt-28 sm:pt-36 pb-14 px-4 sm:px-6">
+        <div class="max-w-7xl mx-auto">
+            <!-- Primary Layered Glass Canvas -->
+            <div class="spatial-window rounded-[2.25rem] p-6 sm:p-10 lg:p-14 relative overflow-hidden">
+                <!-- Inner Volumetric Rim Glow -->
+                <div class="absolute -top-32 -right-32 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-32 -left-32 w-96 h-96 bg-emerald-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center relative z-10">
+                    
+                    <!-- Left Spatial Content Column -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="hero-stagger flex flex-wrap items-center gap-3">
+                            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-amber-400/15 border border-amber-400/35 text-amber-300 text-xs sm:text-sm font-bold">
+                                <i class="fa-solid fa-award text-amber-400"></i>
+                                <span>શ્રીજી ગીર નર્સરી • તાલાલા ગીર ઓરિજિન</span>
+                            </div>
+                        </div>
+
+                        <h1 class="hero-stagger font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.16] tracking-tight">
+                            તાલાલા ગીરની અસલી <span class="bg-gradient-to-r from-amber-300 via-amber-400 to-orange-400 bg-clip-text text-transparent">કેસર આંબાની કલમો</span>
+                        </h1>
+
+                        <p class="hero-stagger text-base sm:text-lg text-emerald-100/80 max-w-2xl leading-relaxed">
+                            તાલાલા ગીરના શ્રેષ્ઠ અને રોગમુક્ત માતૃવૃક્ષોમાંથી વૈજ્ઞાનિક ઢબે તૈયાર થયેલા કલમી રોપા સીધા <strong class="text-white font-semibold">વિનુભાઈ પટેલ (શ્રીજી ગીર નર્સરી)</strong> માંથી મેળવો. ઊંચી ઉત્પાદન ક્ષમતા, મજબૂત દેશી મૂળ અને ૯૮% સફળતા દરની સંપૂર્ણ ખાતરી.
+                        </p>
+
+                        <!-- Spatial Action Buttons -->
+                        <div class="hero-stagger flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                            <a href="#booking" class="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-emerald-950 font-bold text-base shadow-xl shadow-amber-500/25 transition-all hover:-translate-y-0.5">
+                                <i class="fa-solid fa-calendar-check"></i>
+                                <span>કલમો બુક કરો</span>
+                            </a>
+                            <a href="https://wa.me/919106673796?text=%E0%AA%A8%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%87%20%E0%AA%B5%E0%AA%BF%E0%AA%A8%E0%AB%81%E0%AA%AD%E0%AA%BE%E0%AA%88%2C%20%E0%AA%AE%E0%AA%BE%E0%AA%B0%E0%AB%87%20%E0%AA%A4%E0%AA%BE%E0%AA%B2%E0%AA%BE%E0%AA%B2%E0%AA%BE%20%E0%AA%97%E0%AB%80%E0%AA%B0%20%E0%AA%95%E0%AB%87%E0%AA%B8%E0%AA%B0%20%E0%AA%95%E0%AB%87%E0%AA%B0%E0%AB%80%E0%AA%A8%E0%AA%BE%20%E0%AA%B0%E0%AB%8B%E0%AA%AA%E0%AA%BE%20%E0%AA%AC%E0%AB%81%E0%AA%95%20%E0%AA%95%E0%AA%B0%E0%AA%B5%E0%AA%BE%20%E0%AA%9B%E0%AB%87." target="_blank" rel="noopener" class="spatial-pill inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl text-white font-bold text-base">
+                                <i class="fa-brands fa-whatsapp text-xl text-emerald-400"></i>
+                                <span>વોટ્સએપ કરો</span>
+                            </a>
+                        </div>
+
+                        <!-- Proprietor Telemetry Strip -->
+                        <div class="hero-stagger pt-5 border-t border-white/10 flex flex-wrap items-center gap-5 sm:gap-7 text-sm">
+                            <div class="flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-500/30 to-amber-500/30 border border-white/25 text-amber-300 flex items-center justify-center font-display font-bold text-base">
+                                    વિ.પ
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white">વિનુભાઈ પટેલ</p>
+                                    <p class="text-xs text-emerald-200/70">માલિક અને કલમ નિષ્ણાત</p>
+                                </div>
+                            </div>
+                            <div class="h-8 w-px bg-white/15 hidden sm:block"></div>
+                            <a href="tel:+919106673796" class="flex items-center gap-2 font-bold text-amber-300 hover:text-amber-200 transition-colors">
+                                <i class="fa-solid fa-phone-volume"></i>
+                                <span>+91 91066 73796</span>
+                            </a>
+                            <div class="flex items-center gap-2 text-emerald-100/80">
+                                <i class="fa-solid fa-location-dot text-emerald-400"></i>
+                                <span>તાલાલા ગીર, જિ. ગીર સોમનાથ</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Spatial 3D Showcase Window -->
+                    <div class="lg:col-span-5 relative">
+                        <div id="hero-spatial-card" class="tilt-card rounded-[2rem] p-2.5 spatial-widget">
+                            <div class="tilt-glare"></div>
+                            <div class="relative rounded-[1.5rem] overflow-hidden aspect-[4/4] sm:aspect-[4/3] lg:aspect-[4/5]">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=1200&q=85" 
+                                    alt="તાલાલા ગીરની ડાળીઓ પર લૂમઝૂમ પાકેલી સોનેરી કેસર કેરી" 
+                                    class="w-full h-full object-cover scale-105"
+                                    onerror="this.src='https://placehold.co/800x1000/0d1c15/fbbf24?text=Talala+Gir+Kesar+Mangoes'"
+                                >
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#07100c] via-[#07100c]/20 to-transparent"></div>
+
+                                <!-- Bottom Glass Overlay Caption -->
+                                <div class="absolute bottom-4 left-4 right-4 spatial-window rounded-2xl p-4">
+                                    <div class="flex items-center justify-between gap-2 mb-1">
+                                        <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-emerald-950 text-[11px] font-extrabold">
+                                            અસલ ગીર કેસર
+                                        </span>
+                                        <span class="text-xs text-emerald-300 font-semibold">
+                                            <i class="fa-solid fa-check-circle mr-1"></i>GI-ટેગ ઓલાદ
+                                        </span>
+                                    </div>
+                                    <p class="font-display text-base sm:text-lg font-bold text-white leading-snug">
+                                        ઘટ્ટ કેસરી ગર, મધુર સુગંધ અને ૩ વર્ષમાં ભરપૂર ફળ
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Spatial Widget 1 (Top-Left Z-Layer) -->
+                        <div class="floating-widget spatial-widget rounded-2xl px-4 py-3 flex items-center gap-3 absolute -top-4 -left-2 sm:-left-6 z-20">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-500/25 border border-emerald-400/40 text-emerald-300 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-shield-check"></i>
+                            </div>
+                            <div>
+                                <p class="text-[11px] text-emerald-200/75 font-medium">ગુણવત્તા ગેરંટી</p>
+                                <p class="text-xs sm:text-sm font-bold text-white">૧૦૦% ખાતરીપૂર્વકની કલમ</p>
+                            </div>
+                        </div>
+
+                        <!-- Floating Spatial Widget 2 (Middle-Right Z-Layer) -->
+                        <div class="floating-widget spatial-widget rounded-2xl px-4 py-3 hidden sm:flex items-center gap-3 absolute top-1/2 -right-6 -translate-y-1/2 z-20">
+                            <div class="w-10 h-10 rounded-xl bg-amber-500/25 border border-amber-400/40 text-amber-300 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-medal"></i>
+                            </div>
+                            <div>
+                                <p class="text-[11px] text-amber-200/75 font-medium">નર્સરી વારસો</p>
+                                <p class="text-sm font-bold text-white">૧૫+ વર્ષનો અનુભવ</p>
+                            </div>
+                        </div>
+
+                        <!-- Floating Spatial Widget 3 (Bottom-Left Z-Layer) -->
+                        <div class="floating-widget spatial-widget rounded-2xl px-4 py-2.5 flex items-center gap-2.5 absolute -bottom-4 left-4 sm:-left-4 z-20">
+                            <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping"></span>
+                            <span class="text-xs font-bold text-white">તાલાલા ગીર ઓરિજિન • સમગ્ર ગુજરાતમાં ડિલિવરી</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. SPATIAL METRICS BAR ==================== -->
+    <section class="py-8 px-4 sm:px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <div class="spatial-window rounded-3xl p-6 text-center reveal-up hover:border-amber-400/40 transition-colors">
+                    <div class="w-11 h-11 rounded-2xl bg-amber-400/15 text-amber-400 flex items-center justify-center mx-auto mb-3 text-lg">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <div class="font-display text-3xl sm:text-4xl font-extrabold text-white mb-1">
+                        <span class="counter" data-target="25000">0</span>+
+                    </div>
+                    <p class="text-xs sm:text-sm font-semibold text-emerald-200/80">કલમો વિતરિત</p>
+                </div>
+
+                <div class="spatial-window rounded-3xl p-6 text-center reveal-up hover:border-emerald-400/40 transition-colors">
+                    <div class="w-11 h-11 rounded-2xl bg-emerald-400/15 text-emerald-400 flex items-center justify-center mx-auto mb-3 text-lg">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <div class="font-display text-3xl sm:text-4xl font-extrabold text-white mb-1">
+                        <span class="counter" data-target="98">0</span>%
+                    </div>
+                    <p class="text-xs sm:text-sm font-semibold text-emerald-200/80">સફળતા દર</p>
+                </div>
+
+                <div class="spatial-window rounded-3xl p-6 text-center reveal-up hover:border-amber-400/40 transition-colors">
+                    <div class="w-11 h-11 rounded-2xl bg-amber-400/15 text-amber-400 flex items-center justify-center mx-auto mb-3 text-lg">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <div class="font-display text-3xl sm:text-4xl font-extrabold text-white mb-1">
+                        <span class="counter" data-target="100">0</span>%
+                    </div>
+                    <p class="text-xs sm:text-sm font-semibold text-emerald-200/80">રોગમુક્ત રોપા</p>
+                </div>
+
+                <div class="spatial-window rounded-3xl p-6 text-center reveal-up hover:border-emerald-400/40 transition-colors">
+                    <div class="w-11 h-11 rounded-2xl bg-emerald-400/15 text-emerald-400 flex items-center justify-center mx-auto mb-3 text-lg">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+                    <div class="font-display text-3xl sm:text-4xl font-extrabold text-white mb-1">
+                        <span class="counter" data-target="3">0</span> વર્ષમાં
+                    </div>
+                    <p class="text-xs sm:text-sm font-semibold text-emerald-200/80">ફળ આવવાની શરૂઆત</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. INTERACTIVE 3D TILT SAPLING CARDS ==================== -->
+    <section id="varieties" class="py-16 sm:py-24 px-4 sm:px-6">
+        <div class="max-w-7xl mx-auto">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-10 reveal-up">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-xs font-bold mb-3">
+                    સ્પેશિયલ કલેક્શન
+                </span>
+                <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-white mb-4">
+                    ગીર કેસર આંબાની કલમોની જાતો
+                </h2>
+                <p class="text-emerald-100/75 text-base sm:text-lg">
+                    તમારી આંબાવાડી, અતિ-ગીચ વાવેતર અથવા ઘર આંગણાના બગીચા માટે શ્રેષ્ઠ ઉંમર અને કદની કલમ પસંદ કરો.
+                </p>
+            </div>
+
+            <!-- Spatial Filter Pills -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 mb-12 reveal-up">
+                <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-gradient-to-r from-amber-400 to-amber-500 text-emerald-950 shadow-lg shadow-amber-500/25 transition-all">
+                    બધી કલમો
+                </button>
+                <button data-filter="1year" class="filter-btn spatial-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-white">
+                    1 વર્ષની કલમ
+                </button>
+                <button data-filter="2year" class="filter-btn spatial-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-white">
+                    2 વર્ષની મોટી કલમ
+                </button>
+                <button data-filter="hdp" class="filter-btn spatial-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-white">
+                    હાઈ-ડેન્સિટી
+                </button>
+                <button data-filter="kitchen" class="filter-btn spatial-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-white">
+                    કિચન ગાર્ડન
+                </button>
+            </div>
+
+            <!-- 4 Spatial 3D Tilt Sapling Cards -->
+            <div id="plants-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Card 1: 1 વર્ષની કલમ -->
+                <div class="plant-card tilt-card spatial-window rounded-[1.75rem] p-3 flex flex-col justify-between" data-category="1year">
+                    <div class="tilt-glare"></div>
+                    <div>
+                        <div class="relative h-52 rounded-2xl overflow-hidden mb-4">
+                            <img 
+                                src="https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80" 
+                                alt="૧ વર્ષની અસલ ગીર કેસર કલમ" 
+                                class="w-full h-full object-cover"
+                                onerror="this.src='https://placehold.co/600x450/0d1c15/fbbf24?text=1-Year+Kesar+Graft'"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#07100c]/85 via-transparent to-transparent"></div>
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-400 text-emerald-950 text-xs font-extrabold">
+                                સૌથી વધુ માંગ
+                            </span>
+                        </div>
+
+                        <div class="px-2">
+                            <h3 class="font-display text-xl font-bold text-white mb-2">
+                                ૧ વર્ષની કલમી કેસર રોપો
+                            </h3>
+                            <p class="text-xs sm:text-sm text-emerald-100/75 leading-relaxed mb-4">
+                                મોટા પાયે નવી આંબાવાડી બનાવવા માટે આદર્શ. ઝડપથી જમીન પકડી લેનાર મજબૂત રોપો.
+                            </p>
+
+                            <!-- Specs Grid -->
+                            <div class="space-y-2 text-xs bg-black/25 rounded-2xl p-3.5 border border-white/10 mb-5">
+                                <div class="flex justify-between">
+                                    <span class="text-emerald-200/70">ઊંચાઈ:</span>
+                                    <span class="font-bold text-white">૨.૫ થી ૩.૫ ફૂટ</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-emerald-200/70">મૂળ:</span>
+                                    <span class="font-bold text-white">મજબૂત દેશી ગોટલી</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-emerald-200/70">ફળ આવવાનો સમય:</span>
+                                    <span class="font-bold text-amber-300">૩ વર્ષમાં શરૂ</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-2 pb-1">
+                        <button onclick="selectPlantForBooking('૧ વર્ષની કલમી કેસર રોપો')" class="w-full py-3 px-4 rounded-xl bg-white/10 hover:bg-amber-400 text-white hover:text-emerald-950 border border-white/20 hover:border-amber-400 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                            <span>આ કલમ પસંદ કરો</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: 2 વર્ષની મોટી કલમ -->
+                <div class="plant-card tilt-card spatial-window rounded-[1.75rem] p-3 flex flex-col justify-between" data-category="2year">
+                    <div class="tilt-glare"></div>
+                    <div>
+                        <div class="relative h-52 rounded-2xl overflow-hidden mb-4">
+                            <img 
+                                src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=80" 
+                                alt="૨ વર્ષની મોટી કલમી કેસર છોડ" 
+                                class="w-full h-full object-cover"
+                                onerror="this.src='https://placehold.co/600x450/0d1c15/fbbf24?text=2-Year+Mature+Plant'"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#07100c]/85 via-transparent to-transparent"></div>
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-emerald-400 text-emerald-950 text-xs font-extrabold">
+                                વહેલું ઉત્પાદન
+                            </span>
+                        </div>
+
+                        <div class="px-2">
+                            <h3 class="font-display text-xl font-bold text-white mb-2">
+                                ૨ વર્ષની મોટી કલમી છોડ
+                            </h3>
+                            <p class="text-xs sm:text-sm text-emerald-100/75 leading-relaxed mb-4">
+                                જાડું થડ અને અનેક મુખ્ય ડાળીઓ સાથેનો પરિપક્વ છોડ. આખું ૧ વર્ષનો સમય બચાવે છે.
+                            </p>
+
+                            <div class="space-y-2 text-xs bg-black/25 rounded-2xl p-3.5 border border-white/10 mb-5">
+                                <div class="flex justify-between">
+                                    <span class="text-emerald-200/70">ઊંચાઈ:</span>
+                                    <span class="font-bold text-white">૪.૫ થી ૬ ફૂટ</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-emerald-200/70">મૂળ:</span>
+                                    <span class="font-bold text-white">૧૩x૧૩ મોટી બેગ</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-emerald-200/70">ફળ આવવાનો સમય:</span>
+                                    <span class="font-bold text-amber-300">૨ વર્ષમાં શરૂ</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-2 pb-1">
+                        <button onclick="selectPlantForBooking('૨ વર્ષની મોટી કલમી છોડ')" class="w-full py-3 px-4 rounded-xl bg-white/10 hover:bg-amber-400 text-white hover:text-emerald-950 border border-white/20 hover:border-amber-400 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                            <span>આ કલમ પસંદ કરો</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3: હાઈ-ડેન્સિટી (HDP) -->
+                <div class="plant-card tilt-card spatial-window rounded-[1.75rem] p-3 flex flex-col justify-between" data-category="hdp">
+                    <div class="tilt-glare"></div>
+                    <div>
+                        <div class="relative h-52 rounded-2xl overflow-hidden mb-4">
+                            <img 
+                                src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=800&q=80" 
+                                alt="હાઈ-ડેન્સિટી કેસર કલમ" 
+                                class="w-full h-full object-cover"
+                                onerror="this.src='https://placehold.co/600x450/0d1c15/fbbf24?text=High+Density+Kesar'"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#07100c]/85 via-transparent to-transparent"></div>
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-300 text-emerald-950 text-xs font-extrabold">
+                                આધુનિક ખેતી
+                            </span>
+                        </div>
+
+                        <div class="px-2">
+                            <h3 class="font-display text-xl font-bold text-white mb-2">
+                                હાઈ-ડેન્સિટી (HDP) કલમ
+                            </h3>
+                            <p class="text-xs sm:text-sm text-emerald-100/75 leading-relaxed mb-4">
+                                ૧૦x૧૦ અથવા ૧૨x૧૨ ફૂટના ગીચ વાવેતર માટે નીચી કલમ અને એકસરખા કદના ખાસ રોપા.
+                            </p>
+
+                            <div class="space-y-2 text-xs bg-black/25 rounded-2xl p-3.5 border border-white/10 mb-5">
+                                <div class="flex justify-between">
+                                    <span class="text-emerald-200/70">ઊંચાઈ:</span>
+                                    <span class="font-bold text-white">૩ થી ૪ ફૂટ (સંતુલિત)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-emerald-200/70">મૂળ:</span>
+                                    <span class="font-bold text-white">ખાસ ગીર દેશી મૂળ</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-emerald-200/70">ફળ આવવાનો સમય:</span>
+                                    <span class="font-bold text-amber-300">૨.૫ થી ૩ વર્ષ</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-2 pb-1">
+                        <button onclick="selectPlantForBooking('હાઈ-ડેન્સિટી (HDP) કલમ')" class="w-full py-3 px-4 rounded-xl bg-white/10 hover:bg-amber-400 text-white hover:text-emerald-950 border border-white/20 hover:border-amber-400 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                            <span>આ કલમ પસંદ કરો</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 4: કિચન ગાર્ડન / ફાર્મહાઉસ -->
+                <div class="plant-card tilt-card spatial-window rounded-[1.75rem] p-3 flex flex-col justify-between" data-category="kitchen">
+                    <div class="tilt-glare"></div>
+                    <div>
+                        <div class="relative h-52 rounded-2xl overflow-hidden mb-4">
+                            <img 
+                                src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80" 
+                                alt="કિચન ગાર્ડન અને ફાર્મહાઉસ કેસર છોડ" 
+                                class="w-full h-full object-cover"
+                                onerror="this.src='https://placehold.co/600x450/0d1c15/fbbf24?text=Kitchen+Garden+Kesar'"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#07100c]/85 via-transparent to-transparent"></div>
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-emerald-300 text-emerald-950 text-xs font-extrabold">
+                                ઘર આંગણે / કૂંડા માટે
+                            </span>
+                        </div>
+
+                        <div class="px-2">
+                            <h3 class="font-display text-xl font-bold text-white mb-2">
+                                કિચન ગાર્ડન કેસર છોડ
+                            </h3>
+                            <p class="text-xs sm:text-sm text-emerald-100/75 leading-relaxed mb-4">
+                                બંગલા, ફાર્મહાઉસ અને મોટા ડ્રમ કે કૂંડામાં ઉછેરવા માટે ઘટાદાર અને આકર્ષક છોડ.
+                            </p>
+
+                            <div class="space-y-2 text-xs bg-black/25 rounded-2xl p-3.5 border border-white/10 mb-5">
+                                <div class="flex justify-between">
+                                    <span class="text-emerald-200/70">ઊંચાઈ:</span>
+                                    <span class="font-bold text-white">૩.૫ થી ૪.૫ ફૂટ</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-emerald-200/70">મૂળ:</span>
+                                    <span class="font-bold text-white">પોષક લાલ માટી બેગ</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-emerald-200/70">ફળ આવવાનો સમય:</span>
+                                    <span class="font-bold text-amber-300">૨ થી ૩ વર્ષ</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-2 pb-1">
+                        <button onclick="selectPlantForBooking('કિચન ગાર્ડન કેસર છોડ')" class="w-full py-3 px-4 rounded-xl bg-white/10 hover:bg-amber-400 text-white hover:text-emerald-950 border border-white/20 hover:border-amber-400 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                            <span>આ કલમ પસંદ કરો</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. SPATIAL 4-STAGE GRAFTING PROTOCOL ==================== -->
+    <section id="process" class="py-16 sm:py-24 px-4 sm:px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal-up">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-emerald-400/15 border border-emerald-400/30 text-emerald-300 text-xs font-bold mb-3">
+                    વૈજ્ઞાનિક કલમ પ્રક્રિયા
+                </span>
+                <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-white mb-4">
+                    અમારા ૪-તબક્કાના કલમ અને ઉછેર નિયમો
+                </h2>
+                <p class="text-emerald-100/75 text-base sm:text-lg">
+                    તાલાલા ગીરની અમારી નર્સરીનો દરેક રોપો આ ૪ કડક વૈજ્ઞાનિક તબક્કાઓમાંથી પસાર થઈને તૈયાર થાય છે.
+                </p>
+            </div>
+
+            <!-- Connected Spatial Glass Nodes -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+                <!-- Connector Line (Desktop) -->
+                <div class="hidden lg:block absolute top-1/2 left-10 right-10 h-0.5 bg-gradient-to-r from-amber-400/40 via-emerald-400/40 to-amber-400/40 -translate-y-1/2 z-0"></div>
+
+                <!-- Node 1 -->
+                <div class="process-node spatial-window rounded-3xl p-7 relative z-10 hover:-translate-y-1.5 transition-transform">
+                    <div class="flex items-center justify-between mb-5">
+                        <span class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 text-emerald-950 font-display font-extrabold text-xl flex items-center justify-center shadow-lg">
+                            ૦૧
+                        </span>
+                        <i class="fa-solid fa-tree text-2xl text-amber-400/60"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-2">માતૃવૃક્ષ પસંદગી</h3>
+                    <p class="text-sm text-emerald-100/75 leading-relaxed">
+                        તાલાલા ગીરના ૨૦+ વર્ષ જૂના, રોગમુક્ત અને ભરપૂર કેસર કેરી આપતા અસલ માતૃવૃક્ષોમાંથી જ પરિપક્વ ડાળી લેવામાં આવે છે.
+                    </p>
+                </div>
+
+                <!-- Node 2 -->
+                <div class="process-node spatial-window rounded-3xl p-7 relative z-10 hover:-translate-y-1.5 transition-transform">
+                    <div class="flex items-center justify-between mb-5">
+                        <span class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-400 to-emerald-600 text-emerald-950 font-display font-extrabold text-xl flex items-center justify-center shadow-lg">
+                            ૦૨
+                        </span>
+                        <i class="fa-solid fa-seedling text-2xl text-emerald-400/60"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-2">દેશી ગોટલાનું મૂળ</h3>
+                    <p class="text-sm text-emerald-100/75 leading-relaxed">
+                        મજબૂત દેશી આંબાની ગોટલીમાંથી ઉછેરેલા મૂળછોડ (રૂટસ્ટોક) પર કલમ બાંધવામાં આવે છે, જેથી વૃક્ષ દાયકાઓ સુધી ટકી રહે.
+                    </p>
+                </div>
+
+                <!-- Node 3 -->
+                <div class="process-node spatial-window rounded-3xl p-7 relative z-10 hover:-translate-y-1.5 transition-transform">
+                    <div class="flex items-center justify-between mb-5">
+                        <span class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 text-emerald-950 font-display font-extrabold text-xl flex items-center justify-center shadow-lg">
+                            ૦૩
+                        </span>
+                        <i class="fa-solid fa-scissors text-2xl text-amber-400/60"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-2">વૈજ્ઞાનિક કલમ</h3>
+                    <p class="text-sm text-emerald-100/75 leading-relaxed">
+                        અનુભવી કલમ નિષ્ણાતો દ્વારા ચોકસાઈપૂર્વક કલમ જોડાણ કરવામાં આવે છે, જેથી કલમનો સાંધો મજબૂત અને એકરસ બને.
+                    </p>
+                </div>
+
+                <!-- Node 4 -->
+                <div class="process-node spatial-window rounded-3xl p-7 relative z-10 hover:-translate-y-1.5 transition-transform">
+                    <div class="flex items-center justify-between mb-5">
+                        <span class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-400 to-emerald-600 text-emerald-950 font-display font-extrabold text-xl flex items-center justify-center shadow-lg">
+                            ૦૪
+                        </span>
+                        <i class="fa-solid fa-sun text-2xl text-emerald-400/60"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-2">સખ્તાઈ અને માવજત</h3>
+                    <p class="text-sm text-emerald-100/75 leading-relaxed">
+                        ખેતરમાં મોકલતા પહેલા દરેક રોપાને તાલાલાના ખુલ્લા તડકામાં ૬૦ દિવસ હાર્ડનિંગ કરીને સંપૂર્ણ ખડતલ બનાવવામાં આવે છે.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. SPATIAL PHOTO GALLERY WINDOWS ==================== -->
+    <section id="gallery" class="py-16 sm:py-24 px-4 sm:px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 reveal-up">
+                <div>
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-xs font-bold mb-3">
+                        આંબાવાડી અને ફળની ઝલક
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-white">
+                        નર્સરી અને તાલાલા ગીર કેસર ગેલેરી
+                    </h2>
+                </div>
+                <p class="text-sm text-emerald-100/75 max-w-md">
+                    તંદુરસ્ત કલમી રોપાઓથી લઈને લૂમઝૂમ પાકતી સોનેરી ગીર કેસર કેરી સુધીની ઝલક.
+                </p>
+            </div>
+
+            <!-- Spatial Bento Glass Windows -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-5">
+                <div class="gallery-item lg:col-span-6 spatial-window rounded-3xl p-2.5 group overflow-hidden">
+                    <div class="relative h-72 sm:h-80 rounded-2xl overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1591073113125-e46713c829ed?auto=format&fit=crop&w=1000&q=80" 
+                            alt="તાલાલા ગીરની પાકેલી કેસર કેરી" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            onerror="this.src='https://placehold.co/800x600/0d1c15/fbbf24?text=Golden+Kesar+Harvest'"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#07100c]/90 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-emerald-950 text-[11px] font-bold">અસલ ઓલાદ</span>
+                            <h3 class="font-display text-xl font-bold text-white mt-1">સોનેરી અને કેસરી ગર ધરાવતી કેસર કેરી</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item lg:col-span-3 spatial-window rounded-3xl p-2.5 group overflow-hidden">
+                    <div class="relative h-72 sm:h-80 rounded-2xl overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=80" 
+                            alt="નર્સરીમાં ઉછરેલા રોપા" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            onerror="this.src='https://placehold.co/600x600/0d1c15/10b981?text=Nursery+Saplings'"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#07100c]/90 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="font-display text-lg font-bold text-white">તંદુરસ્ત રોપાની ક્યારીઓ</h3>
+                            <p class="text-xs text-emerald-200/80">રોગમુક્ત અને લીલાછમ પાંદડા</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item lg:col-span-3 spatial-window rounded-3xl p-2.5 group overflow-hidden">
+                    <div class="relative h-72 sm:h-80 rounded-2xl overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=900&q=85" 
+                            alt="ડાળીઓ પર લૂમઝૂમ લટકતી કેસર કેરીનું વૃક્ષ" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            onerror="this.src='https://placehold.co/600x600/0d1c15/fbbf24?text=Mango+Tree+Branches'"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#07100c]/90 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="font-display text-lg font-bold text-white">લૂમઝૂમ કેરીઓથી લદાયેલી ડાળીઓ</h3>
+                            <p class="text-xs text-emerald-200/80">પ્રમાણિત માતૃવૃક્ષની કલમ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item lg:col-span-5 spatial-window rounded-3xl p-2.5 group overflow-hidden">
+                    <div class="relative h-64 sm:h-72 rounded-2xl overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80" 
+                            alt="મજબૂત મૂળ ધરાવતો છોડ" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            onerror="this.src='https://placehold.co/600x500/0d1c15/10b981?text=Strong+Rootstock'"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#07100c]/90 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="font-display text-lg font-bold text-white">મજબૂત દેશી મૂળ તંત્ર</h3>
+                            <p class="text-xs text-emerald-200/80">૯૮% આંબાવાડીમાં જીવંત રહેવાની સફળતા</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item lg:col-span-7 spatial-window rounded-3xl p-2.5 group overflow-hidden">
+                    <div class="relative h-64 sm:h-72 rounded-2xl overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80" 
+                            alt="તાલાલા ગીરની લીલીછમ આંબાવાડી" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            onerror="this.src='https://placehold.co/1000x500/0d1c15/10b981?text=Talala+Gir+Orchards'"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#07100c]/90 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="font-display text-lg font-bold text-white">સમગ્ર ગુજરાતમાં વાવેતર અને માવજત માર્ગદર્શન</h3>
+                            <p class="text-xs text-emerald-200/80">ખાડા તૈયાર કરવા, અંતર અને ખાતર-પાણી અંગે વિનુભાઈ પટેલની સીધી સલાહ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. SPATIAL CONTACT & LIVE WHATSAPP BOOKING CONSOLE ==================== -->
+    <section id="booking" class="py-16 sm:py-24 px-4 sm:px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="spatial-window rounded-[2.25rem] p-6 sm:p-10 lg:p-12 relative overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start relative z-10">
+                    
+                    <!-- Left Column: Proprietor Spatial Card -->
+                    <div class="lg:col-span-5 space-y-6 reveal-up">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-xs font-bold">
+                            સીધો નર્સરી સંપર્ક
+                        </span>
+                        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+                            <span class="text-amber-400">વિનુભાઈ પટેલ</span> પાસેથી તમારા રોપા બુક કરો
+                        </h2>
+                        <p class="text-sm sm:text-base text-emerald-100/75 leading-relaxed">
+                            નવી આંબાવાડી માટે જથ્થાબંધ કલમો કે ઘર આંગણે માટે છોડ ખરીદવા અમને સીધો કૉલ કરો અથવા બાજુના ફોર્મ દ્વારા વોટ્સએપ બુકિંગ મોકલો.
+                        </p>
+
+                        <!-- Proprietor Glass Console -->
+                        <div class="spatial-widget rounded-3xl p-6 space-y-5">
+                            <div class="flex items-center gap-4">
+                                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-emerald-500 text-emerald-950 shadow-lg shrink-0 flex items-center justify-center">
+                                    <i class="fa-solid fa-seedling text-2xl"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs font-bold text-amber-400">માલિક / સંચાલક</span>
+                                    <h3 class="font-display text-2xl font-bold text-white">વિનુભાઈ પટેલ</h3>
+                                    <p class="text-xs text-emerald-200/80">શ્રીજી ગીર નર્સરી, તાલાલા ગીર</p>
+                                </div>
+                            </div>
+
+                            <div class="space-y-3 pt-3 border-t border-white/10">
+                                <!-- Direct Call Action -->
+                                <a href="tel:+919106673796" class="flex items-center justify-between p-3.5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 transition-all group">
+                                    <div class="flex items-center gap-3.5">
+                                        <div class="w-10 h-10 rounded-xl bg-amber-400/20 text-amber-400 flex items-center justify-center text-lg">
+                                            <i class="fa-solid fa-phone"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-[11px] text-emerald-200/70">સીધો કૉલ કરો</p>
+                                            <p class="text-base sm:text-lg font-bold text-white tracking-wide">+91 91066 73796</p>
+                                        </div>
+                                    </div>
+                                    <span class="px-3 py-1 rounded-full bg-amber-400 text-emerald-950 text-xs font-bold group-hover:scale-105 transition-transform">
+                                        કૉલ કરો
+                                    </span>
+                                </a>
+
+                                <!-- Copy Mobile Number Button -->
+                                <button type="button" onclick="copyMobileNumber()" class="w-full flex items-center justify-between p-3.5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 transition-all text-left">
+                                    <div class="flex items-center gap-3.5">
+                                        <div class="w-10 h-10 rounded-xl bg-emerald-400/20 text-emerald-400 flex items-center justify-center text-lg">
+                                            <i class="fa-regular fa-copy"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-[11px] text-emerald-200/70">મોબાઇલ નંબર સેવ કરવા</p>
+                                            <p class="text-sm font-bold text-white">નંબર કોપી કરો (+91 91066 73796)</p>
+                                        </div>
+                                    </div>
+                                    <span id="copy-badge" class="px-3 py-1 rounded-full bg-white/10 text-emerald-200 text-xs font-semibold">
+                                        કોપી
+                                    </span>
+                                </button>
+
+                                <!-- Location -->
+                                <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                                    <div class="w-10 h-10 rounded-xl bg-amber-400/20 text-amber-400 flex items-center justify-center text-lg shrink-0">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-[11px] text-emerald-200/70">નર્સરીનું સ્થળ</p>
+                                        <p class="text-sm font-semibold text-white leading-snug">
+                                            તાલાલા ગીર, જિ. ગીર સોમનાથ, ગુજરાત – ૩૬૨૧૫૦
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Interactive Gujarati WhatsApp Booking Console -->
+                    <div class="lg:col-span-7 reveal-up">
+                        <div class="spatial-widget rounded-3xl p-6 sm:p-9">
+                            <div class="flex items-center justify-between gap-4 mb-6">
+                                <div>
+                                    <h3 class="font-display text-2xl sm:text-3xl font-bold text-white">
+                                        ઓનલાઇન કલમ બુકિંગ ફોર્મ
+                                    </h3>
+                                    <p class="text-xs sm:text-sm text-emerald-200/75 mt-1">
+                                        વિગતો ભરીને સીધો વિનુભાઈ પટેલના વોટ્સએપ પર ઓર્ડર મેસેજ મોકલો.
+                                    </p>
+                                </div>
+                                <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 border border-emerald-400/40 text-emerald-400 flex items-center justify-center text-2xl shrink-0">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </div>
+                            </div>
+
+                            <form id="booking-form" class="space-y-4">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="farmer-name" class="block text-xs font-bold text-emerald-100 mb-1.5">નામ *</label>
+                                        <input type="text" id="farmer-name" required placeholder="દા.ત., રમેશભાઈ પટેલ" class="spatial-input w-full px-4 py-3.5 rounded-xl text-sm font-medium">
+                                    </div>
+                                    <div>
+                                        <label for="farmer-phone" class="block text-xs font-bold text-emerald-100 mb-1.5">મોબાઇલ નંબર *</label>
+                                        <input type="tel" id="farmer-phone" required placeholder="દા.ત., 98765 43210" class="spatial-input w-full px-4 py-3.5 rounded-xl text-sm font-medium">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="farmer-city" class="block text-xs font-bold text-emerald-100 mb-1.5">ગામ / શહેર *</label>
+                                        <input type="text" id="farmer-city" required placeholder="દા.ત., જૂનાગઢ / રાજકોટ / અમદાવાદ" class="spatial-input w-full px-4 py-3.5 rounded-xl text-sm font-medium">
+                                    </div>
+                                    <div>
+                                        <label for="plant-quantity" class="block text-xs font-bold text-emerald-100 mb-1.5">કલમની સંખ્યા (નંગ) *</label>
+                                        <input type="number" id="plant-quantity" min="1" required placeholder="દા.ત., 100" class="spatial-input w-full px-4 py-3.5 rounded-xl text-sm font-medium">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="plant-variety" class="block text-xs font-bold text-emerald-100 mb-1.5">કલમનો પ્રકાર પસંદ કરો *</label>
+                                    <select id="plant-variety" class="spatial-input w-full px-4 py-3.5 rounded-xl text-sm font-semibold">
+                                        <option value="૧ વર્ષની કલમી કેસર રોપો">૧ વર્ષની કલમી કેસર રોપો (૨.૫ - ૩.૫ ફૂટ)</option>
+                                        <option value="૨ વર્ષની મોટી કલમી છોડ">૨ વર્ષની મોટી કલમી છોડ (૪.૫ - ૬ ફૂટ)</option>
+                                        <option value="હાઈ-ડેન્સિટી (HDP) કલમ">હાઈ-ડેન્સિટી (HDP) કલમ</option>
+                                        <option value="કિચન ગાર્ડન કેસર છોડ">કિચન ગાર્ડન કેસર છોડ</option>
+                                        <option value="મિશ્ર / વિનુભાઈ પટેલની સલાહ જોઈએ છે">મિશ્ર / વિનુભાઈ પટેલની સલાહ જોઈએ છે</option>
+                                    </select>
+                                </div>
+
+                                <div class="pt-2">
+                                    <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 text-emerald-950 font-extrabold text-base shadow-xl shadow-emerald-500/25 transition-all hover:-translate-y-0.5 flex items-center justify-center gap-3">
+                                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                                        <span>વોટ્સએપ પર બુકિંગ મોકલો (+91 91066 73796)</span>
+                                    </button>
+                                </div>
+                            </form>
+
+                            <!-- Live Toast Feedback -->
+                            <div id="booking-toast" class="hidden mt-4 p-3.5 rounded-2xl bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 text-xs sm:text-sm font-medium flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-400 text-base"></i>
+                                <span id="toast-message">વિનુભાઈ પટેલને તમારો ઓર્ડર મેસેજ મોકલવા માટે વોટ્સએપ ખૂલી રહ્યું છે...</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. SPATIAL FOOTER ==================== -->
+    <footer class="px-4 sm:px-6 pt-4 pb-10 text-center">
+        <div class="max-w-4xl mx-auto spatial-window rounded-3xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5 text-left">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-400 to-emerald-500 text-emerald-950 shadow-md shrink-0 flex items-center justify-center">
+                    <i class="fa-solid fa-seedling text-lg"></i>
+                </div>
+                <div>
+                    <p class="font-display font-bold text-base text-white">શ્રીજી ગીર નર્સરી • તાલાલા ગીર</p>
+                    <p class="text-xs text-emerald-200/75">સંચાલક: વિનુભાઈ પટેલ (+91 91066 73796)</p>
+                </div>
+            </div>
+            <p class="text-xs text-emerald-200/60">&copy; <span id="current-year"></span> શ્રીજી ગીર નર્સરી. સર્વ હક્ક સ્વાધીન.</p>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING BOTTOM visionOS SPATIAL DOCK ==================== -->
+    <nav aria-label="Spatial Navigation Dock" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 w-[94%] max-w-lg">
+        <div class="spatial-widget rounded-full p-1.5 flex items-center justify-between shadow-2xl">
+            <a href="#hero" data-section="hero" class="dock-tab active flex-1 py-2.5 px-2 rounded-full text-center text-xs sm:text-sm font-bold bg-white/15 text-amber-300 shadow-inner transition-all flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-house text-xs"></i>
+                <span>મુખ્ય</span>
+            </a>
+            <a href="#varieties" data-section="varieties" class="dock-tab flex-1 py-2.5 px-2 rounded-full text-center text-xs sm:text-sm font-semibold text-emerald-100/80 hover:text-white transition-all flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-seedling text-xs"></i>
+                <span>કલમો</span>
+            </a>
+            <a href="#process" data-section="process" class="dock-tab flex-1 py-2.5 px-2 rounded-full text-center text-xs sm:text-sm font-semibold text-emerald-100/80 hover:text-white transition-all flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-gears text-xs"></i>
+                <span>પ્રક્રિયા</span>
+            </a>
+            <a href="#gallery" data-section="gallery" class="dock-tab flex-1 py-2.5 px-2 rounded-full text-center text-xs sm:text-sm font-semibold text-emerald-100/80 hover:text-white transition-all flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-images text-xs"></i>
+                <span>ગેલેરી</span>
+            </a>
+            <a href="#booking" data-section="booking" class="dock-tab flex-1 py-2.5 px-2 rounded-full text-center text-xs sm:text-sm font-semibold text-emerald-100/80 hover:text-white transition-all flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-phone text-xs"></i>
+                <span>સંપર્ક</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- ==================== JAVASCRIPT: SPATIAL 3D PHYSICS, DOCK & GSAP ==================== -->
+    <script>
+        // Set Current Year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // 1. Vanilla JS 3D Spatial Tilt Physics + Specular Glare
+        document.querySelectorAll('.tilt-card').forEach(card => {
+            const glare = card.querySelector('.tilt-glare');
+
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+
+                const rotateX = ((y - centerY) / centerY) * -6;
+                const rotateY = ((x - centerX) / centerX) * 6;
+
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.015, 1.015, 1.015)`;
+
+                if (glare) {
+                    const percentX = (x / rect.width) * 100;
+                    const percentY = (y / rect.height) * 100;
+                    glare.style.background = `radial-gradient(circle at ${percentX}% ${percentY}%, rgba(255, 255, 255, 0.22), transparent 65%)`;
+                }
+            });
+
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+            });
+        });
+
+        // 2. Category Filter Pills
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const plantCards = document.querySelectorAll('.plant-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-gradient-to-r', 'from-amber-400', 'to-amber-500', 'text-emerald-950', 'shadow-lg', 'shadow-amber-500/25');
+                    b.classList.add('spatial-pill', 'text-white');
+                });
+                btn.classList.remove('spatial-pill', 'text-white');
+                btn.classList.add('bg-gradient-to-r', 'from-amber-400', 'to-amber-500', 'text-emerald-950', 'shadow-lg', 'shadow-amber-500/25');
+
+                const filter = btn.getAttribute('data-filter');
+                plantCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    if (filter === 'all' || category === filter) {
+                        card.style.display = 'flex';
+                        gsap.fromTo(card, { opacity: 0, y: 16, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: 'power2.out' });
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // 3. Pre-select Plant & Smooth Scroll to Booking Window
+        function selectPlantForBooking(plantName) {
+            const selectEl = document.getElementById('plant-variety');
+            for (let i = 0; i < selectEl.options.length; i++) {
+                if (selectEl.options[i].value === plantName) {
+                    selectEl.selectedIndex = i;
+                    break;
+                }
+            }
+            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => {
+                document.getElementById('farmer-name').focus();
+            }, 650);
+        }
+
+        // 4. Copy Mobile Number with Toast Feedback
+        function copyMobileNumber() {
+            const phoneText = '+91 91066 73796';
+            const tempInput = document.createElement('input');
+            tempInput.value = phoneText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const copyBadge = document.getElementById('copy-badge');
+            copyBadge.textContent = 'કોપી થઈ ગયો!';
+            copyBadge.classList.add('bg-emerald-500', 'text-emerald-950');
+
+            const toast = document.getElementById('booking-toast');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = 'વિનુભાઈ પટેલનો મોબાઇલ નંબર (+91 91066 73796) કોપી થઈ ગયો છે!';
+            toast.classList.remove('hidden');
+
+            setTimeout(() => {
+                copyBadge.textContent = 'કોપી';
+                copyBadge.classList.remove('bg-emerald-500', 'text-emerald-950');
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        // 5. Gujarati WhatsApp Order Builder
+        document.getElementById('booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('farmer-name').value.trim();
+            const phone = document.getElementById('farmer-phone').value.trim();
+            const city = document.getElementById('farmer-city').value.trim();
+            const quantity = document.getElementById('plant-quantity').value.trim();
+            const variety = document.getElementById('plant-variety').value;
+
+            let message = `નમસ્તે વિનુભાઈ પટેલ (શ્રીજી ગીર નર્સરી),\nમારે *તાલાલા ગીર કેસર આંબાની કલમો* બુક કરવી છે:\n\n`;
+            message += `• *નામ:* ${name}\n`;
+            message += `• *મોબાઇલ નંબર:* ${phone}\n`;
+            message += `• *ગામ / શહેર:* ${city}\n`;
+            message += `• *કલમનો પ્રકાર:* ${variety}\n`;
+            message += `• *કલમની સંખ્યા:* ${quantity} નંગ\n\n`;
+            message += `કૃપા કરીને ભાવ અને ડિલિવરીની વિગતો જણાવશો.`;
+
+            const whatsappUrl = `https://wa.me/919106673796?text=${encodeURIComponent(message)}`;
+
+            const toast = document.getElementById('booking-toast');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = 'વિનુભાઈ પટેલને તમારો ઓર્ડર મેસેજ મોકલવા માટે વોટ્સએપ ખૂલી રહ્યું છે...';
+            toast.classList.remove('hidden');
+
+            window.open(whatsappUrl, '_blank', 'noopener');
+        });
+
+        // 6. Active Spatial Dock Tab Highlight on Scroll
+        const sections = ['hero', 'varieties', 'process', 'gallery', 'booking'];
+        const dockTabs = document.querySelectorAll('.dock-tab');
+
+        window.addEventListener('scroll', () => {
+            let current = 'hero';
+            sections.forEach(secId => {
+                const sec = document.getElementById(secId);
+                if (sec && window.scrollY >= sec.offsetTop - 260) {
+                    current = secId;
+                }
+            });
+
+            dockTabs.forEach(tab => {
+                if (tab.getAttribute('data-section') === current) {
+                    tab.classList.add('bg-white/15', 'text-amber-300', 'font-bold');
+                    tab.classList.remove('text-emerald-100/80', 'font-semibold');
+                } else {
+                    tab.classList.remove('bg-white/15', 'text-amber-300', 'font-bold');
+                    tab.classList.add('text-emerald-100/80', 'font-semibold');
+                }
+            });
+        });
+
+        // 7. GSAP Spatial Choreography
+        window.addEventListener('load', () => {
+            gsap.registerPlugin(ScrollTrigger);
+
+            // Hero Staggered Entrance
+            gsap.from('.hero-stagger', {
+                y: 28,
+                opacity: 0,
+                duration: 0.9,
+                stagger: 0.12,
+                ease: 'power3.out'
+            });
+
+            // Hero 3D Showcase Card Depth Pop
+            gsap.from('#hero-spatial-card', {
+                scale: 0.92,
+                opacity: 0,
+                duration: 1.1,
+                delay: 0.2,
+                ease: 'power3.out'
+            });
+
+            // Floating Spatial Widgets Z-Depth Hover Loop
+            gsap.from('.floating-widget', {
+                y: 18,
+                opacity: 0,
+                duration: 0.8,
+                stagger: 0.18,
+                delay: 0.6,
+                ease: 'back.out(1.6)'
+            });
+
+            gsap.to('.floating-widget', {
+                y: -7,
+                duration: 3,
+                repeat: -1,
+                yoyo: true,
+                stagger: 0.4,
+                ease: 'sine.inOut'
+            });
+
+            // Animated Spatial Metric Counters
+            document.querySelectorAll('.counter').forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                ScrollTrigger.create({
+                    trigger: counter,
+                    start: 'top 90%',
+                    once: true,
+                    onEnter: () => {
+                        gsap.to(counter, {
+                            innerText: target,
+                            duration: 2,
+                            snap: { innerText: 1 },
+                            ease: 'power2.out',
+                            onUpdate: function() {
+                                counter.innerText = Math.ceil(this.targets()[0].innerText).toLocaleString();
+                            }
+                        });
+                    }
+                });
+            });
+
+            // Scroll Reveal Elements
+            gsap.utils.toArray('.reveal-up').forEach(elem => {
+                gsap.from(elem, {
+                    scrollTrigger: {
+                        trigger: elem,
+                        start: 'top 88%',
+                        once: true
+                    },
+                    y: 30,
+                    opacity: 0,
+                    duration: 0.8,
+                    ease: 'power2.out'
+                });
+            });
+
+            // Staggered Plant Cards
+            gsap.from('.plant-card', {
+                scrollTrigger: {
+                    trigger: '#plants-grid',
+                    start: 'top 85%',
+                    once: true
+                },
+                y: 32,
+                opacity: 0,
+                duration: 0.75,
+                stagger: 0.12,
+                ease: 'power2.out'
+            });
+
+            // Grafting Process Nodes
+            gsap.from('.process-node', {
+                scrollTrigger: {
+                    trigger: '#process',
+                    start: 'top 82%',
+                    once: true
+                },
+                y: 28,
+                opacity: 0,
+                duration: 0.75,
+                stagger: 0.14,
+                ease: 'power2.out'
+            });
+
+            // Gallery Windows
+            gsap.from('.gallery-item', {
+                scrollTrigger: {
+                    trigger: '#gallery',
+                    start: 'top 84%',
+                    once: true
+                },
+                scale: 0.96,
+                y: 24,
+                opacity: 0,
+                duration: 0.8,
+                stagger: 0.1,
+                ease: 'power2.out'
+            });
+        });
+    </script>
+</body>
+</html>
